@@ -1,0 +1,9 @@
+[project]
+name = "slow-fft"
+version = "0.1.0"
+description = "Slow implementation of a fast Fourier transform"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy>=2.4.6",
+]
