@@ -27,8 +27,7 @@ def fft(v):
     f_v0 = fft(v0)
     f_v1 = fft(v1)
     g = np.array([np.exp(-1j*tau*n/len(v))*f_v1[n] for n in range(len(f_v1))])
-    f_v = np.concatenate((f_v0+g, f_v0 - g))
-    return f_v
+    return np.concatenate((f_v0+g, f_v0 - g))
 
 
 x = np.random.randn(1000000)
